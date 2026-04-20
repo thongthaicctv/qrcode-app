@@ -1,0 +1,5 @@
+pyinstaller --onefile --noconsole qr_app.py
+
+pyinstaller --onefile --noconsole --icon=icon.ico --add-data "icon.ico;." qr_app.py
+
+pyinstaller --onefile --noconsole --clean --icon=icon.ico --hidden-import=openpyxl --name="TAO_QR_V3" qr_app.py
